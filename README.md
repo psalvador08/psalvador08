@@ -38,11 +38,5 @@ A browser-based business card design and generation project.
 
 ---
 
-### Connect With Me
-
-- **Portfolio:** https://coffee-dev-phi.vercel.app/
-
----
-
 *Design. Develop. Deliver.*  
 **Coffee.Dev**
